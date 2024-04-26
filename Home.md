@@ -11,43 +11,44 @@ If you encounter any issues or have questions, we are happy to help via:
 [Please refere to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
 
 # Intro 
-Tasty Grass is a general purpose, procedual grass shader. It leverages modern graphics techniques, such as Compute Shaders and indirect draw for very efficient rendering of hunderest of thousands of blades, often under a one millisecond on a modern mid-range GPU. 
+Tasty Grass Shader is a general purpose, procedual grass and clutter shader for all meshes and the Unity Terrain. It leverages modern graphics techniques, such as Compute Shaders and indirect draw for very efficient rendering of hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
 # Features:
 
 * Carefully crafted grass and clutter rendering system.
 	* Scriptable Object based settings system.
 	* Multiple templates for grass and wind included.
-	* Seperated baking and rendering pass for maximal runtime performance.
+	* Separated baking and rendering pass for maximal runtime performance.
 * Support for any Unity Mesh:
 	* Height controllable via vertex color.
-	* No Read/Write flag requiered.
+	* No Read/Write flag required.
 	* Vertex colors from DCC assets supported.
 	* Vertex colors from Polybrush supported.
 * Support for Unity Terrain.
-	* Grass can be assing to entire terrain or a single Texture Layer.
+	* Grass can be assigned to entire terrain or a single Texture Layer.
 	* Built-In chunk system for optimal runtime performance on large terrains.
-	* Effective Level-Of-Detail and Quality system.
-	* Controll the density over distance via template settings and graphics quality settings.
-	* Disableable use of Alpha-Cliping for Mobile-GPUs.
+Effective Level-Of-Detail and Quality system.
+	* Control the density over distance via template settings and graphics quality settings.
+	* Optional use of Alpha-Cliping for Mobile-GPUs or with variable distance.
 	* Support for MSAA + Alpha-To-Coverage in URP Forward.
-* Powerful procedual generation system.
+	* Effective Level-Of-Detail and Quality system.
+* Powerful procedural generation system.
 	* Up to four customizable layers of randomness via textures.
 	* Use any grayscale texture to control height, offset, bending, thickness, thickness apex and color.
 	* Multiple ready-to-use noise textures included.
-* Beatiful wind system.
-	* Simple and effective procedual wind based on an recent AAA game.
+* Beautiful wind system.
+	* Simple and effective procedural wind based on an recent AAA game.
 	* Tweakable speed, strength and tiling.
 * Hack-friendly source code.
 	* Tasty Grass can be used without Unity components.
 	* Endpoints for custom terrain soloutions included.
 	* All important functions are exposed.
 
+3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.
+
 # Requierements
 - Unity 2021.3+
 - URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support requiered)
-
-
 
 ___
