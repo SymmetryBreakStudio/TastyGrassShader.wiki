@@ -1,4 +1,4 @@
-*This is a auto-generated listing of all tooltips used within this asset* 
+*This is an auto-generated listing of all tooltips used within this asset.*
 
 ## Tgs For Mesh Filter
 
@@ -22,7 +22,10 @@
  * `Terrain Layer Index`: The index of the terrain layer. 
 
 ### Advanced
- * `Size Per Chunk`: The size of a chunk. Smaller settings will make the LOD factor more efficient especially on weaker GPUs. If the chunks are too small however, there will be significant CPU overhead.
+ * `Size Per Chunk`: The size of a chunk. Smaller settings will make the LOD factor more efficient especially on weaker GPUs. If the chunks are too small however, there will be significant CPU overhead. A good value is usually between 16 and 48.
+
+### Debugging
+ * `Show Chunks Bounds`: Shows the bounds of all terrain chunks in editor.
 
 ## Quick Settings
  * `Scale`: The final scaling factor for the height of the grass blades.
@@ -33,6 +36,7 @@
 
 ### Global Quality Settings
  * `Lod Scale`: Global multiplication for of the LOD.
+ * `View Distance`: Global multiplication for the maximum view distance, relative to the LOD ratio. This can be used to reduce the amount of draw calls.
  * `Allow Alpha Clipping`: Mobile GPUs may benefit from disabling this setting. It will however turn grass blades into simple triangles.
  * `Density Scale`: Global multiplication for the density value.
 
@@ -54,15 +58,16 @@
 ## Tgs Bake Settings
 
 ### Runtime Quality
- * `Lod Scale`: The base LOD scale for this bake setting. For settings that create smaller blades, also use smaller values here.
+ * `Base Lod Factor`: The base LOD scale for this bake setting. For settings that create smaller blades, also use smaller values here.
  * `Cast Shadows`: Whether to cast shadows.
- * `Use Alpha Clipping`: Whether to use Alpha-Clipping and Alpha-To-Coverage. If you don't use any settings from the Pixel based Shape category, you may disable this for better performance. 
+ * `Shadow View Distance`: In relation to the LOD, how far shadows should be rendered. Usefully as an extra optimization.
 
 ### Pixel-based Shaping
+ * `Use Alpha Clipping`: Whether to use Alpha-Clipping and Alpha-To-Coverage. If you don't use any settings from the "Pixel-based Shaping" category, you may disable this for better performance. 
+ * `Alpha Clipping View Distance`: In relation to the LOD, how far alpha clipping should be used. Usefully as an extra optimization.
  * `Upper Arc`: The strength of the upper arc. Lower values lead to stronger arcs.
  * `Lower Arc`: The strength of the lower arc. Higher values lead to stronger arcs.
  * `Tip Rounding`: Values greater than 0 will introduce a more rounded shape. Helpful for stylization
- * `Tip Offset`: Pixel offset of the tip. Together with the right values for lower and upper arc, this can be used to create less triangle-like shapes.
 
 ### Wind
  * `Wind Intensity Scale`: Scaling factor for the current wind settings. A value of 0 will disable wind interaction entirely, which is useful for ground clutter.
@@ -73,13 +78,20 @@
  * `Smoothness`: The PBR smoothness used for shading.
 
 ### Base Settings
- * `Density`: How much grass to create per square meter.
+ * `Density`: How much grass to create approximately per square meter.
  * `Grow Direction`: The grow direction of the grass. Other values than (0, 1, 0) can be used to create ground clutter.
  * `Grow Direction By Surface Normal`: Whether to grow in the upwards direction (at 0.0) or the surface normals (at 1.0).
  * `Scruffiness`: How much variation there should be in the grass grow directions. Also affects shading normals.
  * `Limpness`: How much the tip should be moved back to the ground. Moderate values are good to create ground clutter.
  * `Clump Count`: How many blades should be created at the same position. Note that blades can't be created across multiple triangles.
- * `Height Cutoff`: How tall a blade has at least to be to be placed. If it is smaller than this threshold, is is removed.
+ * `Minimal Height`: If a blade is smaller than this threshold, it will be removed.
+ * `Twirl`: How much the blade is twisted around its center. Even small values greatly enhance the voluminousness of a grass field.
+ * `Flatten`: How much the blade vertices are flattened, based on the ground normal. Can be used to create ground clutter.
+
+### Stem
+ * `Stem Generate`: Generates a stem. Usefully for flowers or other plants. Will only create one stem per clump.
+ * `Stem Color`: The color of the stem.
+ * `Stem Thickness Ratio`: The thickness of the stem, in relation to the blade thickness.
 
 ### Layers
  * `Noise Texture 0`: The noise texture used for Layer 0.

@@ -1,6 +1,6 @@
 ::git pull
 
-pandoc --from=gfm -s .\export_notice._hidden .\main.md .\Quick-Start.md .\reference.md --pdf-engine=lualatex  -V "mainfont:Segoe UI" -V "monofont:Consolas" -V "geometry:margin=1in" -o Manual.pdf
+pandoc --from=gfm -s .\export_notice._hidden .\Home.md .\Quick-Start.md .\Code-Reference.md --pdf-engine=lualatex  -V "mainfont:Segoe UI" -V "monofont:Consolas" -V "geometry:margin=1in" -o Manual.pdf
 
 .\Manual.pdf 
 

@@ -2,15 +2,16 @@
 
 ## Support and Contact
 
-If you encounter any issues or have questions, we are happy to help via
+If you encounter any issues or have questions, we are happy to help via:
 * Discord: https://discord.gg/RgJxqkNYqR
 * GitHub: https://github.com/SymmetryBreakStudio/TastyGrassShader
 * Email: support@symmetrybreak.com 
 
+## Roadmap & Feature requests
+[Please refere to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
+
 # Intro 
 Tasty Grass is a general purpose, procedual grass shader. It leverages modern graphics techniques, such as Compute Shaders and indirect draw for very efficient rendering of hunderest of thousands of blades, often under a one millisecond on a modern mid-range GPU. 
-
-Tasty Grass Shader is a general purpose, procedual grass shader. It leverages modern graphics techniques, such as Compute Shaders and indirect draw for very efficient rendering of hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
 # Features:
 
@@ -47,10 +48,6 @@ Tasty Grass Shader is a general purpose, procedual grass shader. It leverages mo
 - URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support requiered)
 
-# Open features (Road Map)
 
-- Simple physical interaction.
-- More procedual shapes.
-- Support for textures.
 
 ___
