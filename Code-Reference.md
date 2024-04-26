@@ -1,0 +1,103 @@
+*This is a auto-generated listing of all tooltips used within this asset* 
+
+## Tgs For Mesh Filter
+
+### General
+ * `Bake Settings`: The bake settings used for this object.
+ * `Quick Settings`: Use to quickly modify the bake settings.
+ * `Wind Settings`: Wind setting used for this object.
+
+### Vertex Color Masking
+ * `Density From Mesh Color Channel`: If, and what, vertex color channel to mask the grass growing on this object.
+
+## Tgs For Unity Terrain
+
+### General
+ * `Bake Settings`: The bake settings used for this object.
+ * `Quick Settings`: Use to quickly modify the bake settings.
+ * `Wind Settings`: Wind setting used for this object.
+
+### Terrain Layer Masking
+ * `Mask Density By Terrain Texture Layer`: Enable to let the grass only grow on a certain terrain layer.
+ * `Terrain Layer Index`: The index of the terrain layer. 
+
+### Advanced
+ * `Size Per Chunk`: The size of a chunk. Smaller settings will make the LOD factor more efficient especially on weaker GPUs. If the chunks are too small however, there will be significant CPU overhead.
+
+## Quick Settings
+ * `Scale`: The final scaling factor for the height of the grass blades.
+ * `Density`: The final scaling factor for the density of the grass blades.
+ * `Tint`: The final color tint for any grass blades.
+
+## Tasty Grass Shader Global Settings
+
+### Global Quality Settings
+ * `Lod Scale`: Global multiplication for of the LOD.
+ * `Allow Alpha Clipping`: Mobile GPUs may benefit from disabling this setting. It will however turn grass blades into simple triangles.
+ * `Density Scale`: Global multiplication for the density value.
+
+## Noise Setting
+ * `Disable`: If set to 1, this layer will not be applied.
+ * `Tiling`: Tiling factor of the noise texture. Larger values will lead to more repetition. Note that the final values gets divided by 100.
+ * `Value Scale`: Scale applied to the raw noise value texture, before passed to the modifiers. Practically the same as a contrast modifier in image editing.
+ * `Value Offset`: Offset applied to the raw noise value texture, before passed to the modifiers. Practically the same as a brightness modifier in image editing.
+
+### Modifiers
+ * `Height`: The height of a grass blade. Negative values will internally be clamped to 0.0, so you can negative numbers here for masking.
+ * `Offset`: How far the blade should be created from the geometry. Negative values will internally be clamped to > 0.0, so you can negative numbers here for masking. You can use this settings to get experimental, for example to create simple flowers. (See the flowers preset for that.)
+ * `Length`: The side-extending length of a blade. Negative values will internally be clamped to 0.0, so you can negative numbers here for masking.
+ * `Thickness`: The thickness of a blade.
+ * `Thickness Apex`: The apex or mid-point of the thickness.
+ * `Color Influence`: How much the color property will blend in color to the blade. Negative values will internally be clamped to 0.0, so you can negative numbers here for masking.
+ * `Color`: The color to blend on-top of the grass blade, controlled by Color Influence.
+
+## Tgs Bake Settings
+
+### Runtime Quality
+ * `Lod Scale`: The base LOD scale for this bake setting. For settings that create smaller blades, also use smaller values here.
+ * `Cast Shadows`: Whether to cast shadows.
+ * `Use Alpha Clipping`: Whether to use Alpha-Clipping and Alpha-To-Coverage. If you don't use any settings from the Pixel based Shape category, you may disable this for better performance. 
+
+### Pixel-based Shaping
+ * `Upper Arc`: The strength of the upper arc. Lower values lead to stronger arcs.
+ * `Lower Arc`: The strength of the lower arc. Higher values lead to stronger arcs.
+ * `Tip Rounding`: Values greater than 0 will introduce a more rounded shape. Helpful for stylization
+ * `Tip Offset`: Pixel offset of the tip. Together with the right values for lower and upper arc, this can be used to create less triangle-like shapes.
+
+### Wind
+ * `Wind Intensity Scale`: Scaling factor for the current wind settings. A value of 0 will disable wind interaction entirely, which is useful for ground clutter.
+ * `Wind Pivot Offset`: The offset of the pivot along the grow direction, used for rotating the grass blades in wind. If you create things like flowers that have height offset applied to them, use this value to make the rotation look correct again. 
+
+### Shading
+ * `Ground Color`: The color of the ground the grass is growing on. Use this to better blend the grass into the environment.
+ * `Smoothness`: The PBR smoothness used for shading.
+
+### Base Settings
+ * `Density`: How much grass to create per square meter.
+ * `Grow Direction`: The grow direction of the grass. Other values than (0, 1, 0) can be used to create ground clutter.
+ * `Grow Direction By Surface Normal`: Whether to grow in the upwards direction (at 0.0) or the surface normals (at 1.0).
+ * `Scruffiness`: How much variation there should be in the grass grow directions. Also affects shading normals.
+ * `Limpness`: How much the tip should be moved back to the ground. Moderate values are good to create ground clutter.
+ * `Clump Count`: How many blades should be created at the same position. Note that blades can't be created across multiple triangles.
+ * `Height Cutoff`: How tall a blade has at least to be to be placed. If it is smaller than this threshold, is is removed.
+
+### Layers
+ * `Noise Texture 0`: The noise texture used for Layer 0.
+ * `Noise Layer 0`: The settings used for Layer 0.
+ * `Noise Texture 1`: The noise texture used for Layer 1.
+ * `Noise Layer 1`: The settings used for Layer 1.
+ * `Noise Texture 2`: The noise texture used for Layer 2.
+ * `Noise Layer 2`: The settings used for Layer 2.
+ * `Noise Texture 3`: The noise texture used for Layer 3.
+ * `Noise Layer 3`: The settings used for Layer 3.
+
+### Internal
+ * `Base Material With Alpha Clipping`: The material used if alpha clipping is enabled.
+ * `Base Material With Out Alpha Clipping`: The material used if alpha clipping is disabled.
+
+## Tgs Wind Settings
+ * `Direction`: The direction of the wind in degree.
+ * `Strength`: The strength of the wind.
+ * `Patch Size`: The size of a wind patch. Smaller values may create more believable settings.
+ * `Speed`: The speed of how fast the wind patches move.
+
