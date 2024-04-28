@@ -13,7 +13,7 @@ If you encounter any issues or have questions, we are happy to help via:
 # Intro 
 Tasty Grass Shader is a general purpose, procedual grass and clutter shader for all meshes and the Unity Terrain. It leverages modern graphics techniques, such as Compute Shaders and indirect draw for very efficient rendering of hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
-# Features:
+# Features
 
 * Carefully crafted grass and clutter rendering system.
 	* Scriptable Object based settings system.
@@ -27,7 +27,7 @@ Tasty Grass Shader is a general purpose, procedual grass and clutter shader for 
 * Support for Unity Terrain.
 	* Grass can be assigned to entire terrain or a single Texture Layer.
 	* Built-In chunk system for optimal runtime performance on large terrains.
-Effective Level-Of-Detail and Quality system.
+* Effective Level-Of-Detail and Quality system.
 	* Control the density over distance via template settings and graphics quality settings.
 	* Optional use of Alpha-Cliping for Mobile-GPUs or with variable distance.
 	* Support for MSAA + Alpha-To-Coverage in URP Forward.
@@ -46,7 +46,7 @@ Effective Level-Of-Detail and Quality system.
 
 3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.
 
-# Requierements
+# Requirements
 - Unity 2021.3+
 - URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support requiered)
