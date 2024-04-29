@@ -19,7 +19,7 @@
 
 ### Terrain Layer Masking
  * `Mask Density By Terrain Texture Layer`: Enable to let the grass only grow on a certain terrain layer.
- * `Terrain Layer Index`: The index of the chosen terrain layer. 
+ * `Terrain Layer Index`: The index of the chosen terrain layer.
 
 ### Advanced
  * `Size Per Chunk`: The size of a chunk. Smaller settings will make the LOD factor more efficient especially on weaker GPUs. If the chunks are too small however, there will be significant CPU overhead. A good value is usually between 16 and 48.
@@ -49,7 +49,7 @@
 ### Modifiers
  * `Height`: The height of a grass blade. Negative values will internally be clamped to 0.0, so you can have negative numbers here for masking.
  * `Offset`: How far the blade should be created from the geometry. Negative values will internally be clamped to > 0.0, so you can have negative numbers here for masking. You can use this settings to get experimental, for example to create simple flowers (see the flowers preset for that).
- * `Length`: The side-extending length of a blade. Negative values will internally be clamped to 0.0, so you can have negative numbers here for masking.
+ * `Width`: The side-extending width of a blade. Negative values will internally be clamped to 0.0, so you can have negative numbers here for masking.
  * `Thickness`: The thickness of a blade.
  * `Thickness Apex`: The apex or mid-point of the thickness.
  * `Color Influence`: How much the color property will blend in color to the blade. Negative values will internally be clamped to 0.0, so you can have negative numbers here for masking.
@@ -71,7 +71,7 @@
 
 ### Wind
  * `Wind Intensity Scale`: Scaling factor for the current wind settings. A value of 0 will disable wind interaction entirely, which is useful for ground clutter.
- * `Wind Pivot Offset`: The offset of the pivot along the growing direction, used for rotating the grass blades in the wind. If you create things like flowers that have height offset applied to them, use this value to make the rotation look correct again. 
+ * `Wind Pivot Offset`: The offset of the pivot along the growing direction, used for rotating the grass blades in the wind. If you create things like flowers that have height offset applied to them, use this value to make the rotation look correct again.
 
 ### Shading
  * `Ground Color`: The color of the ground the grass is growing on. Use this to better blend the grass into the environment.
@@ -105,7 +105,7 @@
 
 ### Internal
  * `Base Material With Alpha Clipping`: The material used if alpha clipping is enabled.
- * `Base Material Without Alpha Clipping`: The material used if alpha clipping is disabled.
+ * `Base Material With Out Alpha Clipping`: The material used if alpha clipping is disabled.
 
 ## Tgs Wind Settings
  * `Direction`: The direction of the wind in degrees.
