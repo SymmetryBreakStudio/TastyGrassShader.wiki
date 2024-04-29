@@ -2,12 +2,12 @@
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
 1. (Import the Tasty Grass Package into your project.)
 2. Select the Gameobject you want to grow grass on.
-3. Add the ``Tasty Grass Shader To Mesh`` component to the Gameobject.
+3. Add the ``Tasty Grass Shader For Mesh`` component to the Gameobject.
 
 ## Adding Grass to a Terrain / Unity Terrain
 1. (Import the Tasty Grass Package into your project.)
 2. Select the Gameobject you want to grow grass on.
-3. Add the ``Tasty Grass Shader To Terrain`` Component to the Gameobject
+3. Add the ``Tasty Grass Shader For Terrain`` Component to the Gameobject.
 
 ### Use a Terrain Layer as Mask.
 
