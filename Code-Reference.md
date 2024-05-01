@@ -113,3 +113,6 @@
  * `Patch Size`: The size of a wind patch. Smaller values may create more believable settings.
  * `Speed`: The speed of how fast the wind patches move.
 
+## Tgs Collider
+ * `Radius`: The radius of the collider.
+
