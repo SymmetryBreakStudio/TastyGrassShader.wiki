@@ -10,6 +10,9 @@
 ### Vertex Color Masking
  * `Density From Mesh Color Channel`: If, and what, vertex color channel to mask the grass growing on this object.
 
+### Other
+ * `Max Blades Per Mesh Triangle`: The maximal amount of blades per triangle on the mesh. Increase when increasing the density doesn't add new blades. Keep as low as possible to avoid issues with memory.
+
 ## Tgs For Unity Terrain
 
 ### General
@@ -87,6 +90,7 @@
  * `Minimal Height`: If a blade is smaller than this threshold, it will be removed.
  * `Twirl`: How much the blade is twisted around its center. Even small values greatly enhance the voluminousness of a grass field.
  * `Flatten`: How much the blade vertices are flattened, based on the ground normal. Can be used to create ground clutter.
+ * `Collider Influence`: How strongly the blades should be pushed away by colliders.
 
 ### Stem
  * `Stem Generate`: Generates a stem. Useful for flowers or other plants. Will only create one stem per clump.

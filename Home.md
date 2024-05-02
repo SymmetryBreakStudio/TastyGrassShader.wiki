@@ -38,6 +38,8 @@ Tasty Grass Shader is a general-purpose procedural grass and clutter shader for 
 * Beautiful wind system:
 	* Simple and effective procedural wind based on an recent AAA game.
 	* Tweakable speed, strength and tiling.
+* Collision system:
+	* Make your objects interact with grass.
 * Hack-friendly source code:
 	* Tasty Grass can be used without Unity components.
 	* Endpoints for custom terrain soloutions included.
