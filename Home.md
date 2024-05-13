@@ -19,6 +19,20 @@ Tasty Grass Shader is a general-purpose procedural grass and clutter shader for 
 	* Scriptable Object-based settings system.
 	* Multiple templates for grass and wind included.
 	* Separated baking and rendering pass for maximum runtime performance.
+* Powerful procedural generation system:
+	* Up to four customizable layers of randomness via textures.
+	* Use any grayscale texture to control height, offset, bending, thickness, thickness apex and color.
+	* Multiple ready-to-use noise textures included.
+
+* Effective Level-Of-Detail and Quality system:
+	* Control the density over distance via template settings and graphics quality settings.
+	* Optional use of Alpha-Clipping for finer grass blade shapes.
+	* Support for Multi-Sampling Anti-Aliasing (MSAA) and Alpha-To-Coverage in URP Forward for maximum visual fidelity.
+* Beautiful wind system:
+	* Simple and effective procedural wind system.
+	* Tweakable speed, strength and tiling.
+* Collision system:
+	* Use sphere colliders to make objects interact with the grass.
 * Support for any Unity Mesh:
 	* Height controllable via vertex color.
 	* No Read/Write flag required.
@@ -27,19 +41,6 @@ Tasty Grass Shader is a general-purpose procedural grass and clutter shader for 
 * Support for Unity Terrain:
 	* Grass can be assigned to entire terrain or to a single Texture Layer.
 	* Built-in chunk system for optimal runtime performance on large terrains.
-* Effective Level-Of-Detail and Quality system:
-	* Control the density over distance via template settings and graphics quality settings.
-	* Optional use of Alpha-Cliping for Mobile GPUs or with variable distance.
-	* Support for MSAA + Alpha-To-Coverage in URP Forward.
-* Powerful procedural generation system:
-	* Up to four customizable layers of randomness via textures.
-	* Use any grayscale texture to control height, offset, bending, thickness, thickness apex and color.
-	* Multiple ready-to-use noise textures included.
-* Beautiful wind system:
-	* Simple and effective procedural wind based on an recent AAA game.
-	* Tweakable speed, strength and tiling.
-* Collision system:
-	* Make your objects interact with grass.
 * Hack-friendly source code:
 	* Tasty Grass can be used without Unity components.
 	* Endpoints for custom terrain soloutions included.
