@@ -11,7 +11,7 @@ If you encounter any issues or have questions, we are happy to help via:
 [Please refer to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
 
 # Intro 
-Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and indirect draw it is very efficient rendering at hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
+Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and indirect draw, it is very efficient rendering at hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
 # Features
 * Carefully-crafted grass and clutter rendering system:
