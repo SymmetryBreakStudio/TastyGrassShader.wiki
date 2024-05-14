@@ -1,19 +1,10 @@
-# Tasty Grass Shader 1.0.1
+# Tasty Grass Shader v1.0.1
+Check the sidebar for different documentation topics.
 
-## Support & Contact
-
-If you encounter any issues or have questions, we are happy to help via:
-* Discord: https://discord.gg/RgJxqkNYqR
-* GitHub: https://github.com/SymmetryBreakStudio/TastyGrassShader
-* Email: support@symmetrybreak.com 
-
-## Roadmap & Feature Requests
-[Please refer to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
-
-# Intro 
+## Intro 
 Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and indirect draw, it is very efficient rendering at hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
-# Features
+## Features
 * **Carefully-crafted grass and clutter rendering system:**
 	* Scriptable Object-based settings system.
 	* Multiple templates for grass and wind included.
@@ -46,9 +37,17 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 	* All important functions are exposed.
 * **3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.**
 
-# Requirements
+## Requirements
 - Unity 2021.3+
 - URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
 
+## Support & Contact
+If you encounter any issues or have questions, we are happy to help via:
+* Discord: https://discord.gg/RgJxqkNYqR
+* GitHub: https://github.com/SymmetryBreakStudio/TastyGrassShader
+* Email: support@symmetrybreak.com 
+
+## Roadmap & Feature Requests
+[Please refer to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
 ___
