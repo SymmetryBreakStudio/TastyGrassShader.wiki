@@ -4,7 +4,9 @@ Check the sidebar for different documentation topics.
 ## Intro 
 Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
-Release trailer: https://youtu.be/h-xbFQRLNzk
+### Links: 
+* [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
+* [Buy it on the Unity Asset Store](https://u3d.as/3fvQ)
 
 ## Features
 * **Carefully-crafted grass and clutter rendering system:**
@@ -15,7 +17,6 @@ Release trailer: https://youtu.be/h-xbFQRLNzk
 	* Up to four customizable layers of randomness via textures.
 	* Use any grayscale texture to control height, offset, bending, thickness, thickness apex and color.
 	* Multiple ready-to-use noise textures included.
-
 * **Effective Level-Of-Detail and Quality system:**
 	* Control the density over distance via template settings and graphics quality settings.
 	* Optional use of Alpha-Clipping for finer grass blade shapes.
