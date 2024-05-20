@@ -4,6 +4,9 @@
 2. Select the Gameobject you want to grow grass on.
 3. Add the ``Tasty Grass Shader For Mesh`` component to the Gameobject.
 
+> [!NOTE]
+> You may need to adjust the ``Max Blades Per Mesh Triangle`` value, if increasing the density doesn't add any further grass blades. But due to GPU memory usage, this value should also be keep as low as possible.
+
 ## Adding Grass to a Terrain / Unity Terrain
 1. (Import the Tasty Grass Package into your project.)
 2. Select the Gameobject you want to grow grass on.
@@ -24,7 +27,30 @@ The index is equivalent to the position of the layer in the Paint Terrain -> Pai
 1. Add the ``Symmetry Break Studio/Tasty Grass Shader/Collider`` Component to the Gameobject.
 2. Adjust the size to your desire. 
 
-For best results, make the collider radius slightly bigger than the object it-self.
+> [!TIP]
+> For best results, make the collider radius slightly bigger than the object it-self.
 
-Note that you can only have up to 8 colliders per Tasty Grass Shader Instance (a mesh or a chunk on a Terrain).
+> [!NOTE]
+> You can only have up to 8 colliders per Tasty Grass Shader Instance (a mesh or a chunk on a Terrain).
+
+## Adding Global Quality Settings
+1. Navigate to your ``Universal Renderer Data`` Asset (Often called ``ForwardRenderer.asset``), used by your current ``Universal Render Pipeline Asset``. 
+2. Click ``Add Renderer Feature`` and click ``Tasty Grass Shader Global Settings``.
+
+The general idea is to have multiple ``Universal Renderer Data`` assets for different levels of fidelity. 
+### Via Code
+Alternatively, you can also change the global settings via code.
+> [!NOTE]
+> You still need the ``Tasty Grass Shader Global Settings`` to be added to the ``Universal Renderer Data`` as shown above.
+
+> [!WARNING]
+> Currently, this modifies the underlying asset. A better API for controlling the settings might be added on demand.
+```
+//...
+TastyGrassShaderGlobalSettings settings = TastyGrassShaderGlobalSettings.lastActiveInstance;
+if(settings != null){
+    settings.densityScale = 0.5f;
+}
+//...
+```
 ___
