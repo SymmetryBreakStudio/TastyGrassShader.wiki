@@ -31,15 +31,22 @@
  * `Show Chunks Bounds`: Shows the bounds of all terrain chunks in editor.
 
 ## Quick Settings
- * `Scale`: The final scaling factor for the height of the grass blades.
+
+### Common
+ * `Scale`: The additional scaling factor for the height of the grass blades.
+ * `Tiling`: The additional tiling factor for noise textures of the grass.
  * `Density`: The final scaling factor for the density of the grass blades.
+
+### Color
  * `Tint`: The final color tint for any grass blades.
+ * `Hue Shift`: Shifts the hue for all colors. Useful to alter the look.
+ * `Saturation`: Controls the saturation of the grass. Useful to alter the look.
 
 ## Tasty Grass Shader Global Settings
 
 ### Global Quality Settings
  * `Lod Scale`: Global multiplication for of the LOD.
- * `View Distance`: Global multiplication for the maximum view distance, relative to the LOD ratio. This can be used to reduce the amount of draw calls.
+ * `Lod Falloff Exponent`: The exponent for the internal LOD factor. Higher values will reduce the amount of blades visible at distance. This can be used to improve performance.
  * `Allow Alpha Clipping`: Mobile GPUs may benefit from disabling this setting. It will however turn grass blades into simple triangles.
  * `Density Scale`: Global multiplication for the density value.
 
