@@ -1,4 +1,4 @@
-# Tasty Grass Shader v1.0.1
+# Tasty Grass Shader v1.0.2
 Check the sidebar for different documentation topics.
 
 ## Intro 
@@ -41,7 +41,7 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 	* All important functions are exposed.
 * **3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.**
 
-*The feature works in editor, but is broken in build due to potential Unity bug. See: https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-72435
+*The feature works in editor, but is broken in build due to a potential Unity bug. See: https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-72435
 
 ## Requirements
 - Unity 2021.3+
