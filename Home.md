@@ -54,6 +54,9 @@ If you encounter any issues or have questions, we are happy to help via:
 * GitHub: https://github.com/SymmetryBreakStudio/TastyGrassShader
 * Email: support@symmetrybreak.com 
 
+## Further Notes
+* The skybox which is used for the screenshots is not included in the package.
+
 ## Roadmap & Feature Requests
 [Please refer to our GitHub issues page.](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues)
 ___
