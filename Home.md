@@ -6,6 +6,7 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 
 ### Links: 
 * [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
+* [Download the demo from itch.io](https://symmetrybreak.itch.io/tasty-grass-shader-demo)
 * [Buy it on the Unity Asset Store](https://u3d.as/3fvQ)
 
 ## Features
@@ -26,7 +27,7 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 	* Tweakable speed, strength and tiling.
 * **Collision system:**
 	* Use sphere colliders to make objects interact with the grass.
-* **Support for any Unity Mesh:**
+* **Support for any Unity Mesh (experimental * ) :**
 	* Height controllable via vertex color.
 	* No Read/Write flag required.
 	* Vertex colors from DCC assets supported.
@@ -39,6 +40,8 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 	* Endpoints for custom terrain soloutions included.
 	* All important functions are exposed.
 * **3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.**
+
+*The feature works in editor, but is broken in build due to potentiall Unity bug. See: https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-72435
 
 ## Requirements
 - Unity 2021.3+
