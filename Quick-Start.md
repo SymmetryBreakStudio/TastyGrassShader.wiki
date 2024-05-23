@@ -1,7 +1,9 @@
 # Before you start
-## ⚠️Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
-There is an ongoing issue with AMD Graphics Cards and Unity when using DirectX 11 or DirectX 12 with Tasty Grass Shader. **Even if you don't have this issue, it will still some of your players if you don't apply the workaround.** See here for details: https://github.com/SymmetryBreakStudio/TastyGrassShader/issues/10
-## Workaround
+## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
+When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity.
+> [!WARNING]
+> Even if you don't have this issue, it will still affect all your players with AMD GPUs, unless you apply the workaround.
+### Applying the Workaround
 As a Workaround, limited your project to the usage of Vulkan on Windows. 
 
 1. Navigating to your Player Settings -> Standalone -> Other Settings
@@ -10,8 +12,10 @@ As a Workaround, limited your project to the usage of Vulkan on Windows.
 4. Remove any instance of ``Direct3D11`` and ``Direct3D12``
 5. Restart the Editor.
 
-Any updates will be announced on Discord and in the GitHub issue. 
+![grafik](https://github.com/SymmetryBreakStudio/TastyGrassShader/assets/18037091/12893b3d-4930-4126-8657-ea1187293979)
 
+
+Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in the [GitHub issue](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues/10). 
 # Quick Start
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
 1. (Import the Tasty Grass Package into your project.)
