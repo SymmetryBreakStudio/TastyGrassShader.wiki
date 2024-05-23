@@ -1,11 +1,11 @@
 # Before you start
 ## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
-When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity.
+When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity. In the most recent version, TGS will ask you if you want to apply the workaround manually.
 > [!WARNING]
 > Even if you don't have this issue, it will still affect all your players with AMD GPUs, unless you apply the workaround.
-### Applying the Workaround
-As a Workaround, limited your project to the usage of Vulkan on Windows. 
-
+### Applying the workaround automatically
+After you start Unity, TGS will detect if you have settings affected by the bug and display a dialogue box. Simply selected ``Switch to Vulkan``.
+### Applying the workaround manually
 1. Navigating to your Player Settings -> Standalone -> Other Settings
 2. Uncheck ``Auto Graphics API for Windows``
 3. Add ``Vulkan`` as a Graphics API.
