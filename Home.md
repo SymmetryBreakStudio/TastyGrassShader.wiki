@@ -4,7 +4,7 @@ Check the sidebar for different documentation topics.
 ## Intro 
 Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
-Tasty Grass Shader works by baking all blades and clutter for each object into a mesh at loading time. These meshes are specially compressed to be easy on bandwidth and video memory. Baking the 
+Tasty Grass Shader works by pre-baking all grass blades into a mesh at load time. Pre baking gives the adv
 ### Links: 
 * [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
 * [Download the demo from itch.io](https://symmetrybreak.itch.io/tasty-grass-shader-demo)
@@ -50,20 +50,22 @@ Tasty Grass Shader works by baking all blades and clutter for each object into a
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
 
 ## FAQ
-### How is Tasty Grass Shader (TGS) different from other grass shaders?
-TGS is a prod
-Short answer: TGS pre-bakes the shape and placement of each blade once per level load. 
+### How does Tasty Grass Shader work?
+Tasty Grass Shader is procedual grass shader. Each blade is placed and formed based on multiple, customizable textures, which map to parameters such as height or color of a grass blade. A blade is represented by a single triangle, which can be further shaped into grass, and even pebbles, leaves and more.
 
-* Two technologies, geometric and heightmap.
-* Geometric is used by TGS and many others, heightmap rather esoteric, but sometimes usefull for aestetic reasons.
-* Geometry may be pre-made or procedual, TGS uses procedual.
-* Procedual may be via geometry shaders or otherwise. TGS uses compute shaders for baking and clasic vertex-fragment for rendering.
-  * Geometry shaders are avoided nowadays, since they have a high performance penality and are easily out-performed by other solutions.
-* TGS uses a compute shader to bake a mesh. Each blade is a single triangle, which is stored in a specially compressed way to reduce memory bandwidth.
+Tasty Grass Shader stricly seperates creating the grass from rendering it. This gives a lot of room to increase visual richness, as users don't need to worrie about how procedual paramters affecting the performance. Everything expensive is done once at loading and then baked into a single mesh. At runtime, only effects such as wind are applied per-frame. Only the amount of grass and its size will affect performance.
+
+### How is Tasty Grass Shader (TGS) different from other grass shaders?
+Compared to solutions that rely on **geometry shaders** (meaning that the geometry is generated on-the-fly with a special GPU feature), Tasty Grass Shader benefits from this seperation performance wise. (Not to mention that geometry shaders have a upfront performance penality and are considered legacy by most GPU manufactors and are only kept around for backwards-compatibility reasons.)
+
+Compared to soluations that rely on **GPU-Instancing** (that means repeating one or multiple meshe many times), Tasty Grass Shader benefits from its procedural approach, allowing for more visual variation. Also, using patches of grass may create issues with steep terrain, as these meshes may clip trough geometry. 
 
 ### How does Tasty Grass Shader integrate into Unity?
-TGS is added to a Unity Terrain or a Mesh by a single Component. No additional setup is requiered. For global settings, a render feature may be added to the current render pipeline, which exposes settings such as LOD factor or global density.
+TGS is added to a Unity Terrain or a Mesh by a single Component. No additional setup is requiered. 
 
+For global settings, a render feature may be added to the current render pipeline, which exposes settings such as LOD factor or global density.
+### Can you add feature X?
+We would be happy to hear from you about features you are missing. After all, we can not imagine all possible usecases or how important they are for you. Please get in touch with us via Discord, email or create an issue here.
 
 ## Support & Contact
 If you encounter any issues or have questions, we are happy to help via:
