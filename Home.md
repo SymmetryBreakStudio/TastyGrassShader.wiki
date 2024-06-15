@@ -4,6 +4,7 @@ Check the sidebar for different documentation topics.
 ## Intro 
 Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter framework. It is compatible with all meshes and the Unity Terrain System. Leveraging modern graphics techniques such as Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades, often under one millisecond on a modern mid-range GPU.
 
+Tasty Grass Shader works by baking all blades and clutter for each object into a mesh at loading time. These meshes are specially compressed to be easy on bandwidth and video memory. Baking the 
 ### Links: 
 * [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
 * [Download the demo from itch.io](https://symmetrybreak.itch.io/tasty-grass-shader-demo)
@@ -47,6 +48,22 @@ Tasty Grass Shader is a general-purpose procedural grass, flowers and clutter fr
 - Unity 2021.3+
 - URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
+
+## FAQ
+### How is Tasty Grass Shader (TGS) different from other grass shaders?
+TGS is a prod
+Short answer: TGS pre-bakes the shape and placement of each blade once per level load. 
+
+* Two technologies, geometric and heightmap.
+* Geometric is used by TGS and many others, heightmap rather esoteric, but sometimes usefull for aestetic reasons.
+* Geometry may be pre-made or procedual, TGS uses procedual.
+* Procedual may be via geometry shaders or otherwise. TGS uses compute shaders for baking and clasic vertex-fragment for rendering.
+  * Geometry shaders are avoided nowadays, since they have a high performance penality and are easily out-performed by other solutions.
+* TGS uses a compute shader to bake a mesh. Each blade is a single triangle, which is stored in a specially compressed way to reduce memory bandwidth.
+
+### How does Tasty Grass Shader integrate into Unity?
+TGS is added to a Unity Terrain or a Mesh by a single Component. No additional setup is requiered. For global settings, a render feature may be added to the current render pipeline, which exposes settings such as LOD factor or global density.
+
 
 ## Support & Contact
 If you encounter any issues or have questions, we are happy to help via:
