@@ -2,7 +2,7 @@
 ## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
 When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity. In the most recent version, TGS will ask you if you want to apply the workaround manually.
 > [!WARNING]
-> Even if you don't have this issue, it will still affect all your players with AMD GPUs, unless you apply the workaround.
+> Even if you don't have this issue, it will still affect all your players with AMD GPUs who are using Windows, unless you apply the workaround.
 ### Applying the workaround automatically
 Starting with 1.0.3, after you start Unity, TGS will detect if you have settings affected by the bug and display a dialogue box. Simply selected ``Switch to Vulkan``.
 ### Applying the workaround manually
@@ -14,32 +14,46 @@ Starting with 1.0.3, after you start Unity, TGS will detect if you have settings
 
 ![grafik](https://github.com/SymmetryBreakStudio/TastyGrassShader/assets/18037091/12893b3d-4930-4126-8657-ea1187293979)
 
-
 Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in the [GitHub issue](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues/10). 
+
 # Quick Start
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
-1. (Import the Tasty Grass Package into your project.)
-2. Select the Gameobject you want to grow grass on.
-3. Add the ``Tasty Grass Shader For Mesh`` component to the Gameobject.
+1. Add the "Tasty Grass Shader For Mesh" component to the Gameobject you want to use.
+2. Add a new layer. 
+3. Click on the new layer, open the Quick Settings section and select a preset.
 
 > [!NOTE]
-> You may need to adjust the ``Max Blades Per Mesh Triangle`` value, if increasing the density doesn't add any further grass blades. But due to GPU memory usage, this value should also be keep as low as possible.
+> The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.] (https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
 
 ## Adding Grass to a Terrain / Unity Terrain
-1. (Import the Tasty Grass Package into your project.)
-2. Select the Gameobject you want to grow grass on.
-3. Add the ``Tasty Grass Shader For Terrain`` Component to the Gameobject.
+1. Add the "Tasty Grass Shader For Terrain" Component to the Gameobject.
+2. Add a new layer. 
+3. Click on the new layer, open the Quick Settings section and select a preset.
 
-### Use a Terrain Layer as Mask.
+### Grow Grass only a specific terrain layer
+1. Set the target terrain layer. 
+2. Set the Distribution to "By Terrain Layer"
 
-1. Enable the ``Mask Density By Terrain Layer`` option.
-2. Use the terrain layer index to select the layer you wish to grow grass on. 
+### Blend the grass with the colour of the ground (new in 2.0)
+1. Select the target terrain layer.
+2. In the quick settings, adjust the cammouflage slider.
 
-The index is equivalent to the position of the layer in the Paint Terrain -> Paint Texture UI, counting from left to right and starting at 0. 
+### Paint Grass by Hand (new in 2.0)
+1. Set the distribution to "Tasty Grass Shader Paint Tool".
+2. Open the paint tool by clicking the Tasty Grass Shader Icon the Unity Toolbox.
+3. Make sure to select the right layer in the "Target" section.
+4. Start painting by draging the mouse over the terrain while holding the left mouse button.
+5. Erase grass by holding shift.
 
-### Changing the Appearance
-* Choose a different ``Bake Setting`` for different kinds of clutter.
-* Use the quick settings to fine-tune the look to your desire.
+> [!TIP]
+> You can use the "+", "-" and "=" buttons the terrain splatmapt section to add, remove or clone from the terrains splatmap.
+
+> [!NOTE]
+> The terrain must have a Terrain Collider Component.
+
+> [!NOTE]
+> The internal resolution of the distributuion map is tied to the heightmap resolution of the terrain.
+
 
 ## Adding a Collider
 1. Add the ``Symmetry Break Studio/Tasty Grass Shader/Collider`` Component to the Gameobject.
@@ -71,4 +85,26 @@ if(settings != null){
 }
 //...
 ```
+
+## Implementing a load screen (New in 2.0)
+TODO
+
+
+## Using Textures (New in 2.0)
+
+
+# Glosary
+## Preset (``TgsPreset.cs``)
+A Scritpable Object, containing all settings requiered to bake grass. It is rather advanced and indented for Technical-Artists.
+## Layers
+A layer referes to an automatically managed instance of Tasty Grass Shader, defined by Quick Settings a Preset and Terrain/Mesh specific options. 
+## Quick Settings
+A collection of simplified settings, intendet to fine-tune the appearence of the preset to better fit into the final scene. Intendet for Level-Artists.
+## Instance (``TgsInstance.cs``)
+An instance referes to single mesh of grass, controlled by a preset. Technically, the "Tasty Grass Shader for Terrain" and "Tasty Grass Shader for Mesh" are wrappers over one or multiple instances.
+## Chunk
+In the case of Tasty Grass Shader, a chunk describes a square-shaped part of a Unity Terrain. Diving the terrain into chunks is neccessary to reach aceptable performance levels. A small chunk size is ussually better for te GPU, because the level-of-detail can be adjusted more granular. However, it increases the amount of CPU overhead. For the best performance, a carefull balance must be choosen. 
+## Baking (``TgsInstance.cs``, ``TastyGrassShaderCompute.compute``)
+Describes the proccess of placing grass on a given mesh (or terrain chunk) and storing it in a GPU-Buffer using a preset. This process is rather computaional heavy, so it is executed as few times as possible. It is executed on the GPU as an compute-shader, found in ``TastyGrassShaderCompute.compute``.
+ 
 ___

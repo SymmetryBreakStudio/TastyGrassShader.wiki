@@ -15,9 +15,16 @@ Tasty Grass Shader works by pre-baking all grass blades into a mesh at load time
 	* Scriptable Object-based settings system.
 	* Multiple templates for grass and wind included.
 	* Separated baking and rendering pass for maximum runtime performance.
+* **Support for Meshes:**
+	* Height controllable via vertex color.
+	* Vertex colors from DCC assets supported.
+	* Vertex colors from Polybrush supported.
+* **Support for Unity Terrain:**
+	* Grass can be assigned to entire terrain or to a single Texture Layer.
+	* Built-in chunk system for optimal runtime performance on large terrains.
 * **Powerful procedural generation system:**
 	* Up to four customizable layers of randomness via textures.
-	* Use any grayscale texture to control height, offset, bending, thickness, thickness apex and color.
+	* Use any grayscale texture to control height, offset, radius, thickness, thickness apex and color.
 	* Multiple ready-to-use noise textures included.
 * **Effective Level-Of-Detail and Quality system:**
 	* Control the density over distance via template settings and graphics quality settings.
@@ -28,21 +35,12 @@ Tasty Grass Shader works by pre-baking all grass blades into a mesh at load time
 	* Tweakable speed, strength and tiling.
 * **Collision system:**
 	* Use sphere colliders to make objects interact with the grass.
-* **Support for any Unity Mesh (experimental * ) :**
-	* Height controllable via vertex color.
-	* No Read/Write flag required.
-	* Vertex colors from DCC assets supported.
-	* Vertex colors from Polybrush supported.
-* **Support for Unity Terrain:**
-	* Grass can be assigned to entire terrain or to a single Texture Layer.
-	* Built-in chunk system for optimal runtime performance on large terrains.
+
 * **Hack-friendly source code:**
 	* Tasty Grass can be used without Unity components.
 	* Endpoints for custom terrain soloutions included.
 	* All important functions are exposed.
 * **3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.**
-
-*The feature works in editor, but is broken in build due to a potential Unity bug. See: https://issuetracker.unity3d.com/product/unity/issues/guid/UUM-72435
 
 ## Requirements
 - Unity 2021.3+
