@@ -1,4 +1,5 @@
 # Before you start
+As always make sure you have the most recent version of Tasty Grass Shader installed.
 ## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
 When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity. In the most recent version, TGS will ask you if you want to apply the workaround manually.
 > [!WARNING]
@@ -16,17 +17,18 @@ Starting with 1.0.3, after you start Unity, TGS will detect if you have settings
 
 Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in the [GitHub issue](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues/10). 
 
-# Quick Start
+# ⛰️ For Level-Artists
+
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
-1. Add the "Tasty Grass Shader For Mesh" component to the Gameobject you want to use.
+1. Add the "Tasty Grass Shader For Mesh" component to your Game-Object.
 2. Add a new layer. 
 3. Click on the new layer, open the Quick Settings section and select a preset.
 
 > [!NOTE]
-> The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.] (https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
+> The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.](https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
 
 ## Adding Grass to a Terrain / Unity Terrain
-1. Add the "Tasty Grass Shader For Terrain" Component to the Gameobject.
+1. Add the "Tasty Grass Shader For Terrain" Component to your Game-Object.
 2. Add a new layer. 
 3. Click on the new layer, open the Quick Settings section and select a preset.
 
@@ -38,24 +40,26 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 1. Select the target terrain layer.
 2. In the quick settings, adjust the cammouflage slider.
 
-### Paint Grass by Hand (new in 2.0)
-1. Set the distribution to "Tasty Grass Shader Paint Tool".
-2. Open the paint tool by clicking the Tasty Grass Shader Icon the Unity Toolbox.
+> [!NOTE]
+> This feature is currently only compatible with Terrain.
+
+## Grass Painting Tool (new in 2.0)
+1. Set the distribution of your Layer to "Tasty Grass Shader Paint Tool".
+2. Open the paint tool by clicking the Tasty Grass Shader Icon in the Unity Toolbox. TODO INSERT PICTURE
 3. Make sure to select the right layer in the "Target" section.
 4. Start painting by draging the mouse over the terrain while holding the left mouse button.
 5. Erase grass by holding shift.
 
 > [!TIP]
-> You can use the "+", "-" and "=" buttons the terrain splatmapt section to add, remove or clone from the terrains splatmap.
+> You can use the "+", "-" and "=" buttons the terrain splatmapt section to add, remove or clone from the terrains splatmap. For example the clone ("=") function can be very usefully as a starting point.
 
 > [!NOTE]
-> The terrain must have a Terrain Collider Component.
+> The terrain must have a Terrain Collider Component for the painting tool to work.
 
 > [!NOTE]
 > The internal resolution of the distributuion map is tied to the heightmap resolution of the terrain.
 
-
-## Adding a Collider
+## Make Objects Collide With Grass
 1. Add the ``Symmetry Break Studio/Tasty Grass Shader/Collider`` Component to the Gameobject.
 2. Adjust the size to your desire. 
 
@@ -63,14 +67,16 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 > For best results, make the collider radius slightly bigger than the object it-self.
 
 > [!NOTE]
-> You can only have up to 8 colliders per Tasty Grass Shader Instance (a mesh or a chunk on a Terrain).
+> You can only have up to 8 colliders per Tasty Grass Shader Instance (= a mesh or a chunk on a Terrain).
+
+# 🎇 For Technical-Artists
 
 ## Adding Global Quality Settings
-1. Navigate to your ``Universal Renderer Data`` Asset (Often called ``ForwardRenderer.asset``), used by your current ``Universal Render Pipeline Asset``. 
+1. Navigate to your ``Universal Renderer Data`` Asset (often called ``ForwardRenderer.asset``), used by your current ``Universal Render Pipeline Asset``. 
 2. Click ``Add Renderer Feature`` and click ``Tasty Grass Shader Global Settings``.
 
 The general idea is to have multiple ``Universal Renderer Data`` assets for different levels of fidelity. 
-### Via Code
+## Control settings via Code
 Alternatively, you can also change the global settings via code.
 > [!NOTE]
 > You still need the ``Tasty Grass Shader Global Settings`` to be added to the ``Universal Renderer Data`` as shown above.
@@ -85,12 +91,38 @@ if(settings != null){
 }
 //...
 ```
+## Making Your Own Presets
+### How Tasty Grass Shader Works
+Tasty Grass Shader, at its core, can be seen as a *glorified triangle spamer*. Given a mesh, Tasty Grass Shader will procedually generate thoundsands of triangles on top. With the help of textures and coloring, these triangles create the ilussion of grass, dandelions or other clutter.
+
+> [!NOTE]
+> The choice of triangles over quads or other shapes is for both performance and aestetical reasons. Triangles are the most minimal way to represent a surface, making it suitable for usages in high quantities. Also, they only have a singular intersection point with the ground, with avoids issues like grass growing out of the air, reducing head-ache for artists.
+
+Each blade (or triangle) is internaliy defined by these proerties:
+
+* Height: How tall the blade grows.
+* Width: How wide the blade reaches to the side.
+* Thickness: How thick a blade is.
+* Thickness Apex: How skewed the blade is.
+* Offset: How much the blade is lifted of the ground.
+* Colour: The colour of the blade.
+
+To add variation these values are controlled via a texture is used. This texture is called the **noise texture**.  For each grass blade that is spawned, the noise texture is sampled at the location of the blade. The texture value is then uses to controll these properties. For better control, each proertie is **remaped** from the texture value of 0->1 to Min->Max. This package of noise texture and remaping ranges is called a **noise layer**, which there four in total.
+
+After the blade has been generated, various effects can be applied, such as twirl or flatten. For many things, twirl is usefull to add percieved volume to the grass.
+
+# 💻 For Programmers
 
 ## Implementing a load screen (New in 2.0)
-TODO
+When a level is loaded, Tasty Grass Shader may not finish baking all chunks yet, resulting in unpleasint pop-ins.
 
+To know for how long you need to display a load screen, you can use the ``TgsGlobalStatus`` class. Use the ``areAllInstancesReady`` field as an indicator if the scene is ready to be presented yet.
+
+# 🖼️ For 2D-Artists
 
 ## Using Textures (New in 2.0)
+Textures in Tasty Grass Shader may only use a triangle shaped section of the triangle. If you want to create textures, use this reference
+TODO Image Here.
 
 
 # Glosary
