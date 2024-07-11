@@ -42,10 +42,9 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - Grass can be assigned to entire terrain or to a single Texture Layer
 - Built-in chunk system for optimal runtime performance on large terrains
 
-### 🎲Support for any Unity Mesh (experimental)
+### 🎲Support for any Unity Mesh
 - Height controllable via vertex color.
-- No Read/Write flag required.
-- Vertex colors from DCC assets supported.
+- Vertex colors from mesh supported.
 - Vertex colors from Polybrush supported.
 
 ### 🕶️Supports 3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass)
@@ -59,7 +58,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
 - Unity 2021.3+
 - Universal Rendering Pipeline 12.1+
-- (Unity 1.6+)
+- (Burst 1.6+)
 
 ## FAQ
 ### How does Tasty Grass Shader work?
