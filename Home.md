@@ -43,9 +43,11 @@ Tasty Grass Shader works by pre-baking all grass blades into a mesh at load time
 * **3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass) are fully supported.**
 
 ## Requirements
-- Unity 2021.3+
-- URP 12.1+
 - Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
+- Unity 2021.3+
+- Universal Rendering Pipeline 12.1+
+- (Unity 1.6+)
+
 
 ## FAQ
 ### How does Tasty Grass Shader work?
