@@ -10,7 +10,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 * [Buy it on the Unity Asset Store](https://u3d.as/3fvQ)
 
 ## Features
-🌱Powerful procedural generation
+### 🌱Powerful procedural generation
 - Scriptable Object-based settings system
 - Use any grayscale texture to control the distribution of parameters, such as: height, angle, bending, thickness, and color of grass blades
 - Up to four customizable layers of variation
