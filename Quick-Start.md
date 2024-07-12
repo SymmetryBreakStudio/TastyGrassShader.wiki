@@ -92,7 +92,7 @@ if(settings != null){
 ```
 ## Making Your Own Presets
 ### How Tasty Grass Shader Works
->>Tasty Grass Shader can be seen as a *glorified triangle spamer*. Given a mesh or terrain, Tasty Grass Shader will procedually generate thoundsands of triangles on top of it. With the help of textures and coloring, these triangles create the ilussion of grass, dandelions or other clutter.
+>Tasty Grass Shader can be seen as a *glorified geometry spamer*. Given a mesh or terrain, Tasty Grass Shader will procedually generate thoundsands of triangles on top of it. With the help of textures and coloring, these triangles create the ilussion of grass, dandelions or other clutter.
 
 > [!NOTE]
 > The choice of triangles over quads or other shapes is for both performance and aestetical reasons. Triangles are the most minimal way to represent a surface, making it suitable for usages in high quantities. Also, they only have a singular intersection point with the ground, with avoids issues like grass growing out of the air, reducing head-ache for artists.
@@ -105,6 +105,8 @@ Each blade (or triangle) is internally defined by these properties:
 * Skew: How skewed the blade is.
 * Offset: How much the blade is lifted of the ground.
 * Color: The color of the blade.
+
+![Grass schema](https://github.com/user-attachments/assets/829b6b3a-efe0-413a-8628-668260b46200)
 
 To add variation, these values are controlled via a texture is used. This texture is called the **noise texture**.  For each grass blade that is spawned, the noise texture is sampled at the location of the blade. The texture value is then used to control these properties. For better control, each of the properties is **remapped** from the texture value of 0->1 to Min->Max. This package of noise texture and remapping ranges is called a **noise layer**, of which there are four in total.
 
@@ -122,7 +124,7 @@ To know for how long you need to display a load screen, you can use the ``TgsGlo
 # 🖼️ For 2D-Artists
 
 ## Creating Textures (New in 2.0)
-Textures in Tasty Grass Shader may only use a triangle shaped section of the triangle and not the full texture. For reference, it is best to look at the provided textures found in "Assets/SymmetryBreakStudio/TastyGrassShader/Textures/Shapes". Alternativly, textures that were already created using the full texture size, may use the ``Triangle Center`` layout in the Preset, which uses an alternative shapes, intended for such cases.
+Textures in Tasty Grass Shader may only use a triangle shaped section of the triangle and not the full texture. For reference, it is best to look at the provided textures found in "Assets/SymmetryBreakStudio/TastyGrassShader/Textures/Shapes". Alternatively, textures that were already created using the full texture size, may use the ``Triangle Center`` layout in the Preset, which uses an alternative shapes, intended for such cases.
 
 # Glossary
 ## Preset (``TgsPreset.cs``)
