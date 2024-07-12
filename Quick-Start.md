@@ -22,7 +22,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
 1. Add the "Tasty Grass Shader For Mesh" component to the GameObject you want to use.
 2. Add a new layer. 
-3. Click on the new layer, open the Quick Settings section and select a preset.
+3. Click on the new layer, open the Settings section and select a preset.
 
 > [!NOTE]
 > The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.](https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
@@ -30,7 +30,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 ## Adding grass to a Terrain / Unity Terrain
 1. Add the "Tasty Grass Shader For Terrain" Component to your GameObject.
 2. Add a new layer. 
-3. Click on the new layer, open the Quick Settings section and select a preset.
+3. Click on the new layer, open the Settings section and select a preset.
 
 ### Grow grass on only a specific terrain layer
 1. Set the target terrain layer. 
@@ -38,7 +38,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 
 ### Blend the grass with the colour of the ground (new in 2.0)
 1. Select the target terrain layer.
-2. In the quick settings, adjust the Camouflage slider.
+2. In the settings, adjust the Camouflage slider.
 
 ### Paint Grass by Hand (new in 2.0)
 1. Under the layer's Distribution settings, choose the option "Tasty Grass Shader Paint Tool".
@@ -127,9 +127,7 @@ TODO Image Here.
 ## Preset (``TgsPreset.cs``)
 A Scriptable Object, containing all settings required to bake grass. It is rather advanced and intended for Technical Artists.
 ## Layers
-A layer refers to an automatically-managed instance of Tasty Grass Shader, defined by Quick Settings and Preset and Terrain/Mesh specific options. 
-## Quick Settings
-A collection of simplified settings, intended to fine-tune the appearance of the preset to better fit into the final scene. Intended for Level-Artists.
+A layer refers to an automatically-managed instance of Tasty Grass Shader, defined by Settings and Preset and Terrain/Mesh specific options. 
 ## Instance (``TgsInstance.cs``)
 An instance refers to single mesh of grass, controlled by a preset. Technically, the "Tasty Grass Shader for Terrain" and "Tasty Grass Shader for Mesh" are wrappers over one or multiple instances.
 ## Chunk
