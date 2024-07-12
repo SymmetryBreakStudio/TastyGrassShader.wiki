@@ -1,4 +1,4 @@
-# Tasty Grass Shader v1.0.3
+# Tasty Grass Shader v2.0
 Check the sidebar for different documentation topics.
 
 ## Intro 
