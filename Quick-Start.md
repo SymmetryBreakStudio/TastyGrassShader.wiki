@@ -27,6 +27,14 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 > [!NOTE]
 > The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.](https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
 
+### Paint grass using vertex colors (requieres the [PolyBrush Package](https://docs.unity3d.com/Packages/com.unity.polybrush@1.1/manual/index.html))
+1. Select the layer you want to paint grass on.
+2. Set the distribtuion to a color that should mask the grass, for example "Red".
+3. Open the Polybrush window and start painting on the mesh, using the color you previously selected.
+
+> [!NOTE]
+> Some meshes might have a white vertex color by default, leading to grass growing everywhere. You need to use a black brush then to remove grass.
+
 ## Adding grass to a Terrain / Unity Terrain
 1. Add the "Tasty Grass Shader For Terrain" Component to your Game Object.
 2. Add a new layer. 
