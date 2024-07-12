@@ -1,5 +1,5 @@
 # Before you start
-As always make sure you have the most recent version of Tasty Grass Shader installed.
+As always, make sure you have the most recent version of Tasty Grass Shader installed.
 ## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
 When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity. In the most recent version, TGS will ask you if you want to apply the workaround of switching to Vulkan manually.
 > [!WARNING]
@@ -20,7 +20,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 # ⛰️ For Level-Artists
 
 ## Adding Grass to a Mesh / MeshFilter and MeshRenderer
-1. Add the "Tasty Grass Shader For Mesh" component to the GameObject you want to use.
+1. Add the "Tasty Grass Shader For Mesh" component to the Game Object you want to use.
 2. Add a new layer. 
 3. Click on the new layer, open the Settings section and select a preset.
 
@@ -28,7 +28,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 > The mesh must be readable. In most cases, Tasty Grass Shader can assist you in importing your Mesh as readable. [See the Unity documentation for more details.](https://docs.unity3d.com/ScriptReference/Mesh-isReadable.html) 
 
 ## Adding grass to a Terrain / Unity Terrain
-1. Add the "Tasty Grass Shader For Terrain" Component to your GameObject.
+1. Add the "Tasty Grass Shader For Terrain" Component to your Game Object.
 2. Add a new layer. 
 3. Click on the new layer, open the Settings section and select a preset.
 
@@ -36,13 +36,14 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 1. Set the target terrain layer. 
 2. Under the layer's Distribution settings, choose the option "By Terrain Layer".
 
-### Blend the grass with the colour of the ground (new in 2.0)
+### Blend the grass with the color of the ground (new in 2.0)
 1. Select the target terrain layer.
 2. In the settings, adjust the Camouflage slider.
 
 ### Paint Grass by Hand (new in 2.0)
 1. Under the layer's Distribution settings, choose the option "Tasty Grass Shader Paint Tool".
-2. Open the paint tool by clicking the Tasty Grass Shader Icon in the Unity Toolbox. TODO INSERT PICTURE
+2. Open the paint tool by clicking the Tasty Grass Shader Icon in the Unity Toolbox. (Note that this tool will only show if you select a terrain)
+![grafik](https://github.com/user-attachments/assets/8b47073a-df58-4eda-9aa8-8168d61556b7)
 3. Make sure to select the right terrain layer in the "Target" section.
 4. Start painting by dragging the mouse over the terrain while holding the left mouse button.
 5. Erase grass by holding Shift and dragging the left mouse button.
@@ -58,7 +59,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 
 
 ## Adding a Collider
-1. Add the ``Symmetry Break Studio/Tasty Grass Shader/Collider`` Component to the GameObject.
+1. Add the ``Symmetry Break Studio/Tasty Grass Shader/Collider`` Component to the Game Object.
 2. Adjust the size to your desire. 
 
 > [!TIP]
@@ -96,32 +97,32 @@ if(settings != null){
 > [!NOTE]
 > The choice of triangles over quads or other shapes is for both performance and aestetical reasons. Triangles are the most minimal way to represent a surface, making it suitable for usages in high quantities. Also, they only have a singular intersection point with the ground, with avoids issues like grass growing out of the air, reducing head-ache for artists.
 
-Each blade (or triangle) is internaliy defined by these proerties:
+Each blade (or triangle) is internally defined by these properties:
 
 * Height: How tall the blade grows.
 * Angle: How wide the blade reaches to the side.
 * Thickness: How thick a blade is.
 * Skew: How skewed the blade is.
 * Offset: How much the blade is lifted of the ground.
-* Colour: The colour of the blade.
+* Color: The color of the blade.
 
-To add variation these values are controlled via a texture is used. This texture is called the **noise texture**.  For each grass blade that is spawned, the noise texture is sampled at the location of the blade. The texture value is then uses to controll these properties. For better control, each proertie is **remaped** from the texture value of 0->1 to Min->Max. This package of noise texture and remaping ranges is called a **noise layer**, which there four in total.
+To add variation, these values are controlled via a texture is used. This texture is called the **noise texture**.  For each grass blade that is spawned, the noise texture is sampled at the location of the blade. The texture value is then used to control these properties. For better control, each of the properties is **remapped** from the texture value of 0->1 to Min->Max. This package of noise texture and remapping ranges is called a **noise layer**, of which there are four in total.
 
-After the blade has been generated, various effects can be applied, such as twirl or flatten. For many things, twirl is usefull to add percieved volume to the grass.
+After the blade has been generated, various effects can be applied, such as twirl or flatten. For many things, twirl is useful to add perceived volume to the grass.
 
-We recomend copying existing presets as starting points, and from there on to play around with different values to get a feeling for the tool.
+We recommend copying existing presets as starting points, and from there on to play around with different values to get a feeling for the tool.
 
 # 💻 For Programmers
 
 ## Implementing a load screen (New in 2.0)
-When a level is loaded, Tasty Grass Shader may not finish baking all chunks yet, resulting in unpleasint pop-ins.
+When a level is loaded, Tasty Grass Shader may not finish baking all chunks yet, resulting in unpleasant pop-ins.
 
 To know for how long you need to display a load screen, you can use the ``TgsGlobalStatus`` class. Use the ``areAllInstancesReady`` field as an indicator if the scene is ready to be presented yet.
 
 # 🖼️ For 2D-Artists
 
 ## Creating Textures (New in 2.0)
-Textures in Tasty Grass Shader may only use a triangle shaped section of the triangle and not the full texture. For reference, it is best to look at the provied textures found in "Assets/SymmetryBreakStudio/TastyGrassShader/Textures/Shapes". Alternativly, textures that were already created using the full texture size, may use the ``Triangle Center`` layout in the Preset, which uses an alternative shapes, intended for such casess.
+Textures in Tasty Grass Shader may only use a triangle shaped section of the triangle and not the full texture. For reference, it is best to look at the provided textures found in "Assets/SymmetryBreakStudio/TastyGrassShader/Textures/Shapes". Alternativly, textures that were already created using the full texture size, may use the ``Triangle Center`` layout in the Preset, which uses an alternative shapes, intended for such cases.
 
 # Glossary
 ## Preset (``TgsPreset.cs``)
@@ -131,7 +132,7 @@ A layer refers to an automatically-managed instance of Tasty Grass Shader, defin
 ## Instance (``TgsInstance.cs``)
 An instance refers to single mesh of grass, controlled by a preset. Technically, the "Tasty Grass Shader for Terrain" and "Tasty Grass Shader for Mesh" are wrappers over one or multiple instances.
 ## Chunk
-In the case of Tasty Grass Shader, a chunk describes a square-shaped part of a Unity Terrain. Diving the terrain into chunks is necessary to reach acceptable performance levels. A small chunk size is usually better for te GPU, because the level-of-detail can be adjusted more granular. However, it increases the amount of CPU overhead. For the best performance, a careful balance must be chosen. 
+In the case of Tasty Grass Shader, a chunk describes a square-shaped part of a Unity Terrain. Diving the terrain into chunks is necessary to reach acceptable performance levels. A small chunk size is usually better for the GPU, because the level-of-detail can be adjusted more granular. However, it increases the amount of CPU overhead. For the best performance, a careful balance must be chosen. 
 ## Baking (``TgsInstance.cs``, ``TastyGrassShaderCompute.compute``)
 Describes the process of placing grass on a given mesh (or terrain chunk) and storing it in a GPU-Buffer using a preset. This process is rather computationally heavy, so it is executed as few times as possible. It is executed on the GPU as an compute-shader, found in ``TastyGrassShaderCompute.compute``.
  
