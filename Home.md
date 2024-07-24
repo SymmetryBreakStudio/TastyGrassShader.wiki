@@ -58,7 +58,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - All important functions are exposed.
 
 ## Requirements
-- Support for DirectX 11, Metal or Vulkan. (Compute Shader and Draw Indirect support required)
+- Support for [Shader-Compile Target 4.5](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html). (DirectX 11 feature level 11+, OpenGL 4.3+, OpenGL ES 3.1+, Vulkan, Metal.)
 - Unity 2021.3+
 - Universal Rendering Pipeline 12.1+
 - (Burst 1.6+)
