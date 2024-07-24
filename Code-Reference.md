@@ -24,11 +24,14 @@
  * `Camouflage`: How much the color of the ground should be adapted. Currently only works with terrain. 
 
 ## Tasty Grass Shader Global Settings
+
+### Visual
+ * `Custom Rendering Material`: Optional custom material for rendering. If None/Null the default internal material will be used. Helpful, when using custom lighting models or other assets/effects that affect the global rendering are used. See the TgsAmplify
+
+### Performance & Quality
  * `Max Bakes Per Frame`: The maximum amount of instances that are baked per frame.
  * `Density Scale`: Global multiplication for the amount value.
  * `Lod Falloff Exponent`: The exponent for the internal LOD factor. Higher values will reduce the amount of blades visible at distance. This can be used to improve performance.
-
-### Global Quality Settings
  * `Lod Scale`: Global multiplication for of the LOD.
 
 ## Noise Setting
