@@ -50,8 +50,10 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 ### 🕶️Supports 3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass)
 
 ### 🧑‍💻Hack-friendly source code
+- Customizable rendering material for stylistic rendering.
+  - Support for [Amplify Shader Editor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570)
+  - Support for custom shader code.
 - Tasty Grass can be used without Unity components.
-- Nodes for custom shaders in [Amplify Shader Editor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570). 
 - Endpoints for custom terrain solutions included.
 - All important functions are exposed.
 
