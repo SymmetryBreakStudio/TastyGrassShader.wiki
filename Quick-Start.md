@@ -109,10 +109,10 @@ After the blade has been generated, various effects can be applied, such as twir
 
 We recommend copying existing presets as starting points, and from there on to play around with different values to get a feeling for the tool.
 
-## Change the Lighting Model / Customize the Rendering Material
+## Change the Lighting Model / Customize the Rendering Material (new in v2.1)
 If you have specific stylistic or other rendering requirements for your project, you might want to replace the rendering material/shader.
 
-### Create a custom shader for Tasty Grass Shader (new in v2.1)
+### Create a custom shader for Tasty Grass Shader
 #### Via Amplify Shader Editor
 1. Duplicate the template/reference shader file found in "Assets/SymmetryBreakStudio/TastyGrassShader/Shaders/AmplifyShaderEditor/TgsCustomAmplifyShaderExample.shader" into a folder of your own.
 1. Create a material from your new shader.
