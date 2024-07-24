@@ -1,21 +1,7 @@
 # Before you start
-As always, make sure you have the most recent version of Tasty Grass Shader installed.
-## Issues with Tasty Grass Shader + AMD GPUs + DirectX 11/12
-When using Tasty Grass Shader with AMD GPUs and DirectX 11 or 12, it will crash Unity. In the most recent version, TGS will ask you if you want to apply the workaround of switching to Vulkan manually.
-> [!WARNING]
-> Even if you don't have this issue, it will still affect all your players with AMD GPUs who are using Windows, unless you apply the workaround.
-### Applying the workaround automatically
-Starting with 1.0.3, after you start Unity, TGS will detect if you have settings affected by the bug and display a dialogue box. Simply selected ``Switch to Vulkan``.
-### Applying the workaround manually
-1. Navigating to your Player Settings -> Standalone -> Other Settings
-2. Uncheck ``Auto Graphics API for Windows``
-3. Add ``Vulkan`` as a Graphics API.
-4. Remove any instance of ``Direct3D11`` and ``Direct3D12``
-5. Restart the Editor.
-
-![grafik](https://github.com/SymmetryBreakStudio/TastyGrassShader/assets/18037091/12893b3d-4930-4126-8657-ea1187293979)
-
-Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in the [GitHub issue](https://github.com/SymmetryBreakStudio/TastyGrassShader/issues/10). 
+* As always, make sure you have the most recent version of Tasty Grass Shader installed.
+  * **Before you install a newer version, remove the old installation folder found in "Assets/Symmetry Break Studio/Tasty Grass Shader".**
+* Tasty Grass Shader requires no further action after installation via the Unity Package Manager.
 
 # ⛰️ For Level-Artists
 
@@ -83,6 +69,7 @@ Any updates will be announced on [Discord](https://discord.gg/RgJxqkNYqR) and in
 2. Click ``Add Renderer Feature`` and select ``Tasty Grass Shader Global Settings``.
 
 The general idea is to have multiple ``Universal Renderer Data`` assets for different levels of fidelity. 
+
 ## Control settings via Code
 Alternatively, you can also change the global settings via code.
 > [!NOTE]
@@ -122,6 +109,21 @@ After the blade has been generated, various effects can be applied, such as twir
 
 We recommend copying existing presets as starting points, and from there on to play around with different values to get a feeling for the tool.
 
+## Change the Lighting Model / Customize the Rendering Material
+If you have specific stylistic or other rendering requirements for your project, you might want to replace the rendering material/shader.
+
+### Create a custom shader for Tasty Grass Shader
+#### Via Amplify Shader Editor
+1. Duplicate the template/reference shader file found in "Assets/SymmetryBreakStudio/TastyGrassShader/Shaders/AmplifyShaderEditor/TgsCustomAmplifyShaderExample.shader" into a folder of your own.
+1. Create a material from your new shader.
+1. Open the Universal Rendering Data. You may need to add a "Tasty Grass Shader Global Settings" rendering feature if not present.
+1. Set the ``Custom Rendering Material`` to the new material you have created.
+#### Via Shader Code
+This is more advanced, but usefull if you want total control over the shader. There isn't a clear path from here, but there are a few notes and starting points:
+* ``TastyGrassShaderCommon.hlsl`` is the rendering pipeline indiependent core. It contains all functions required to handle the data that is created from the Tasty Grass Shader, as well as all variable names that are used by the Tasty Grass Shader rendering system.
+* ``TastyGrassShaderURP.shader`` is a greate starting point, as it only contains code from Tasty Grass Shader that is used for the Universal Rendering Pipeline. This also a great example to see how to use the functions in ``TastyGrassShaderCommon.hlsl`` are used in practice.
+
+
 # 💻 For Programmers
 
 ## Implementing a load screen (New in 2.0)
@@ -140,7 +142,7 @@ A Scriptable Object, containing all settings required to bake grass. It is rathe
 ## Layers
 A layer refers to an automatically-managed instance of Tasty Grass Shader, defined by Settings and Preset and Terrain/Mesh specific options. 
 ## Instance (``TgsInstance.cs``)
-An instance refers to single mesh of grass, controlled by a preset. Technically, the "Tasty Grass Shader for Terrain" and "Tasty Grass Shader for Mesh" are wrappers over one or multiple instances.
+An instance refers to a single mesh of grass, controlled by a preset. Technically, the "Tasty Grass Shader for Terrain" and "Tasty Grass Shader for Mesh" are wrappers over one or multiple instances.
 ## Chunk
 In the case of Tasty Grass Shader, a chunk describes a square-shaped part of a Unity Terrain. Diving the terrain into chunks is necessary to reach acceptable performance levels. A small chunk size is usually better for the GPU, because the level-of-detail can be adjusted more granular. However, it increases the amount of CPU overhead. For the best performance, a careful balance must be chosen. 
 ## Baking (``TgsInstance.cs``, ``TastyGrassShaderCompute.compute``)
