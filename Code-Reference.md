@@ -89,7 +89,6 @@
  * `Limpness`: How much the tip should be moved back to the ground. Moderate values are good to create ground clutter.
 
 ### Blade Shape
- * `Use Alpha Clipping`: Whether to use Alpha-Clipping and Alpha-To-Coverage. If you don't use any settings from the "Pixel-based Shaping" category, you may disable this for better performance. 
  * `Texture`: The optional texture to use.
  * `Texture Uv Layout`: What UV layout to use.
  * `Procedural Shape Blend`: Controls the mix between the procedural shape or the texture.
