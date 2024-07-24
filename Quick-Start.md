@@ -112,7 +112,7 @@ We recommend copying existing presets as starting points, and from there on to p
 ## Change the Lighting Model / Customize the Rendering Material
 If you have specific stylistic or other rendering requirements for your project, you might want to replace the rendering material/shader.
 
-### Create a custom shader for Tasty Grass Shader
+### Create a custom shader for Tasty Grass Shader (new in v2.1)
 #### Via Amplify Shader Editor
 1. Duplicate the template/reference shader file found in "Assets/SymmetryBreakStudio/TastyGrassShader/Shaders/AmplifyShaderEditor/TgsCustomAmplifyShaderExample.shader" into a folder of your own.
 1. Create a material from your new shader.
