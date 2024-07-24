@@ -24,14 +24,15 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - Renders hundreds of thousands of blades often under one millisecond on a modern mid-range GPU.
 
 ### 🌬️Wind and collision system
-- Simple and effective procedural wind
-- Tweakable wind speed, strength and patterns
-- Use sphere colliders to make objects interact with the grass
+- Simple and effective procedural wind.
+- Tweakable wind speed, strength and patterns.
+- [Use sphere colliders to make objects interact with the grass](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#adding-a-collider).
 
 ### 🌿Flexible
-- Use custom textures for grass blades
-- Create your own plants and flowers
-- Also usable for ground debris - like fallen leaves and pebbles
+- [Use custom textures for grass blades.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#%EF%B8%8F-for-2d-artists)
+- [Create your own plants and flowers.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#making-your-own-presets)
+- Also usable for ground debris, like fallen leaves and pebbles.
+- Slope cutoff control.
 
 ### 🛫Easy to get started
 - 14 presets for grass, flowers and debris included
@@ -39,21 +40,22 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - 4 wind presets included
 
 ### ⛰️Support for Unity Terrain
-- Grass can be assigned to entire terrain or to a single Texture Layer
+- [Grass can be assigned to entire terrain, a single Texture Layer or painted.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#adding-grass-to-a-terrain--unity-terrain).
 - Built-in chunk system for optimal runtime performance on large terrains
 
 ### 🎲Support for any Unity Mesh
 - Height controllable via vertex color.
-- Vertex colors from mesh supported.
-- Vertex colors from Polybrush supported.
+  - Vertex colors from mesh supported.
+  - [Vertex colors from Polybrush supported.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#paint-grass-using-vertex-colors-requieres-the-polybrush-package)
 
 ### 🕶️Supports 3D (Forward and Deferred) and VR (Single-Pass Instanced and Multipass)
 
 ### 🧑‍💻Hack-friendly source code
-- Customizable rendering material for stylistic rendering.
-  - Support for [Amplify Shader Editor](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570)
-  - Support for custom shader code.
-- Tasty Grass can be used without Unity components.
+- Support for custom rendering materials.
+    - [Via Amplify Shader Editor.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#create-a-custom-shader-for-tasty-grass-shader)
+    - [Via Shader-Code.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#via-shader-code)
+- [API for loadscreens.](https://github.com/SymmetryBreakStudio/TastyGrassShader/wiki/Quick-Start#implementing-a-load-screen-new-in-20)
+- Independent use from Unity components supported.
 - Endpoints for custom terrain solutions included.
 - All important functions are exposed.
 
