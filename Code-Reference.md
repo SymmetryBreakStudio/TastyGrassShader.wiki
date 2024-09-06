@@ -13,8 +13,10 @@
  * `Preset`: The preset used. Must not be null.
 
 ### Common
- * `Amount`: The final scaling factor for the amount of the grass blades.
- * `Height`: The additional scaling factor for the height of the grass blades.
+ * `Amount`: Final scaling factor for the amount of the grass blades.
+ * `Height`: Additional scaling factor for the height of the grass blades.
+ * `Thickness`: Additional scaling factor for the thickness of the grass blades.
+ * `Angle`: Additional scaling factor for the thickness of the grass blades.
  * `Tiling`: The additional tiling factor for noise textures of the grass.
 
 ### Color
@@ -27,6 +29,7 @@
 
 ### Visual
  * `Custom Rendering Material`: Optional custom material for rendering. If None/Null the default internal material will be used. Helpful, when using custom lighting models or other assets/effects that affect the global rendering are used. See the TgsAmplify
+ * `No Alpha To Coverage`: Fixes alpha issues with XR by disabling alpha to coverage and using simple alpha clipping instead. Note that this prevents MSAA from working with the grass. Only works with the default builtin shader. 
 
 ### Performance & Quality
  * `Max Bakes Per Frame`: The maximum amount of instances that are baked per frame.
