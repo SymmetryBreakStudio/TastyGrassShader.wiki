@@ -29,7 +29,7 @@
 
 ### Visual
  * `Custom Rendering Material`: Optional custom material for rendering. If None/Null the default internal material will be used. Helpful, when using custom lighting models or other assets/effects that affect the global rendering are used. See the TgsAmplify
- * `No Alpha To Coverage`: Fixes alpha issues with XR by disabling alpha to coverage and using simple alpha clipping instead. Note that this prevents MSAA from working with the grass. Only works with the default builtin shader. 
+ * `No Alpha To Coverage`: Fixes alpha issues with XR by disabling alpha to coverage and using simple alpha clipping instead. Note that this prevents MSAA from working with the grass. May only work with the default TGS shader/customRenderingMaterial is set to null.
 
 ### Performance & Quality
  * `Max Bakes Per Frame`: The maximum amount of instances that are baked per frame.
