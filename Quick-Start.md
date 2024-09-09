@@ -34,6 +34,10 @@
 1. Select the target terrain layer.
 2. In the settings, adjust the Camouflage slider.
 
+### Adjust the slope cut-off
+1. Select the target terrain layer.
+2. In the settings, adjust the Slope Bias slider.
+
 ### Paint Grass by Hand (new in 2.0)
 1. Under the layer's Distribution settings, choose the option "Tasty Grass Shader Paint Tool".
 2. Open the paint tool by clicking the Tasty Grass Shader Icon in the Unity Toolbox. (Note that this tool will only show if you select a terrain)
