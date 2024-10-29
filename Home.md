@@ -21,7 +21,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - Control density over distance via template settings and graphics quality settings.
 - Optional use of Alpha-Clipping for finer grass blade shapes.
 - Support for Multi-Sampling Anti-Aliasing (MSAA) and Alpha-To-Coverage in URP Forward for maximum visual fidelity.
-- Renders hundreds of thousands of blades often under one millisecond on a modern mid-range GPU.
+- Renders hundreds of thousands of blades, often under one millisecond, on a modern mid-range GPU.
 
 ### 🌬️Wind and collision system
 - Simple and effective procedural wind.
