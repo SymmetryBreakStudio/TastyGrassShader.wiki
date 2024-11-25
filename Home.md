@@ -1,4 +1,4 @@
-# Tasty Grass Shader v2.1.5
+# Tasty Grass Shader v2.2.0
 ![](https://private-user-images.githubusercontent.com/7820090/330388429-8d85cd31-56cb-4e5f-a572-230ed86f27f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzI1NDU3ODMsIm5iZiI6MTczMjU0NTQ4MywicGF0aCI6Ii83ODIwMDkwLzMzMDM4ODQyOS04ZDg1Y2QzMS01NmNiLTRlNWYtYTU3Mi0yMzBlZDg2ZjI3ZjcucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTEyNSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDExMjVUMTQzODAzWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YjMzNzNmNTA2YTE5MTZkNGEzNTMxZTNlZDAxMTEwMTBmYjk2YmMwZDEwZjk2ODc1YWVlMjNhM2JiMTEwYTcyNiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.coXOEDtMRW6ea8-MFqlD0WCNJOVjKs-W6xbX8NlCPYA)
 
 Tasty Grass Shader is a procedural framework for grass, vegetation and debris. Leveraging modern graphics techniques like Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades!
@@ -65,7 +65,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 ## Requirements
 - Support for [Shader-Compile Target 4.5](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html). (DirectX 11 feature level 11+, OpenGL 4.3+, OpenGL ES 3.1+, Vulkan, Metal.)
 - Unity 2021.3+
-- Universal Rendering Pipeline 12.1+
+- Universal Rendering Pipeline 12.1+ OR High Definition Render Pipeline 12.1+ (Beta)
 - (Burst 1.6+)
 
 ## Support & Contact
