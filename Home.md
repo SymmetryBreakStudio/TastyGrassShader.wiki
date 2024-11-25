@@ -1,13 +1,16 @@
-# Tasty Grass Shader v2.1.4
-Check the sidebar for different documentation topics.
+# Tasty Grass Shader v2.1.5
+![](https://private-user-images.githubusercontent.com/7820090/330388429-8d85cd31-56cb-4e5f-a572-230ed86f27f7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzI1NDU3ODMsIm5iZiI6MTczMjU0NTQ4MywicGF0aCI6Ii83ODIwMDkwLzMzMDM4ODQyOS04ZDg1Y2QzMS01NmNiLTRlNWYtYTU3Mi0yMzBlZDg2ZjI3ZjcucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MTEyNSUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDExMjVUMTQzODAzWiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YjMzNzNmNTA2YTE5MTZkNGEzNTMxZTNlZDAxMTEwMTBmYjk2YmMwZDEwZjk2ODc1YWVlMjNhM2JiMTEwYTcyNiZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.coXOEDtMRW6ea8-MFqlD0WCNJOVjKs-W6xbX8NlCPYA)
 
-## Intro 
 Tasty Grass Shader is a procedural framework for grass, vegetation and debris. Leveraging modern graphics techniques like Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades!
 
-### Links: 
+### Links
 * [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
 * [Download the demo from itch.io](https://symmetrybreak.itch.io/tasty-grass-shader-demo)
 * [Buy it on the Unity Asset Store](https://u3d.as/3fvQ)
+
+### Contact
+* [Discord (Symmetry Break Studio)](https://discord.com/invite/RgJxqkNYqR)
+* [Email (support@symmetrybreak.com)](mailto:support@symmetrybreak.com)
 
 ## Features
 ### 🌱Powerful procedural generation
@@ -21,7 +24,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 - Control density over distance via template settings and graphics quality settings.
 - Optional use of Alpha-Clipping for finer grass blade shapes.
 - Support for Multi-Sampling Anti-Aliasing (MSAA) and Alpha-To-Coverage in URP Forward for maximum visual fidelity.
-- Renders hundreds of thousands of blades often under one millisecond on a modern mid-range GPU.
+- Renders hundreds of thousands of blades, often under one millisecond, on a modern mid-range GPU.
 
 ### 🌬️Wind and collision system
 - Simple and effective procedural wind.
