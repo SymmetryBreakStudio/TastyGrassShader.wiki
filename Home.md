@@ -4,10 +4,14 @@ Check the sidebar for different documentation topics.
 ## Intro 
 Tasty Grass Shader is a procedural framework for grass, vegetation and debris. Leveraging modern graphics techniques like Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades!
 
-### Links: 
+### Links
 * [Watch the release trailer on YouTube](https://youtu.be/h-xbFQRLNzk)
 * [Download the demo from itch.io](https://symmetrybreak.itch.io/tasty-grass-shader-demo)
 * [Buy it on the Unity Asset Store](https://u3d.as/3fvQ)
+
+### Contact
+* [Discord (Symmetry Break Studio)](https://discord.com/invite/RgJxqkNYqR)
+* [Email (support@symmetrybreak.com)](support@symmetrybreak.com)
 
 ## Features
 ### 🌱Powerful procedural generation
