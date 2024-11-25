@@ -11,7 +11,7 @@ Tasty Grass Shader is a procedural framework for grass, vegetation and debris. L
 
 ### Contact
 * [Discord (Symmetry Break Studio)](https://discord.com/invite/RgJxqkNYqR)
-* [Email (support@symmetrybreak.com)](support@symmetrybreak.com)
+* [Email (support@symmetrybreak.com)](mailto:support@symmetrybreak.com)
 
 ## Features
 ### 🌱Powerful procedural generation
