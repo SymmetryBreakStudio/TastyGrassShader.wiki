@@ -1,4 +1,4 @@
-# Tasty Grass Shader v2.5.1
+# Tasty Grass Shader v2.5.2
 ![TGS2_AssetStore_Social_3](https://github.com/user-attachments/assets/e515f2a7-7a24-484e-9098-679ae5413a6c)
 Tasty Grass Shader is a procedural framework for grass, vegetation and debris. Leveraging modern graphics techniques like Compute Shaders and Indirect Draw, it is very efficient at rendering hundreds of thousands of blades!
 
